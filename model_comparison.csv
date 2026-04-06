@@ -1,0 +1,4 @@
+Model Name,Valid mIoU,Valid RMSE,Test mIoU,Test RMSE
+vanilla-unet,0.8945,0.0543,0.8910,0.0534
+noskip-unet,0.8739,0.0561,0.8705,0.0534
+residual-unet,0.9123,0.0585,0.9068,0.0580
